@@ -10,7 +10,7 @@ I’ve never been a traditional software developer; my background is in **IT inf
 ☕ **Support my work**
 If you like what I’m trying to do or find any of my tools useful, feel free to fuel my ever-growing AI token consumption with a small donation! :)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ttomhu
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ttomhu)
 
 
 ### 👋 Szia!
@@ -25,4 +25,4 @@ Sosem voltam klasszikus szoftverfejlesztő: az **IT infrastruktúra-üzemelteté
 ☕ **Támogatás**
 Ha szimpatikus a törekvésem, vagy hasznosnak találod valamelyik elkészült programomat, egy kis adománnyal támogathatod a folyamatosan növekvő tokenfogyasztásomat! :)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ttomhu
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ttomhu)
